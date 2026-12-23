@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>衡水打工人加班餐！一人一锅热煲｜霞姐鸡煲（衡水桃城）</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; background: #faf6f0; color: #33302c; line-height: 1.7; padding-bottom: 48px; }
+  header { background: linear-gradient(135deg, #a82d22 0%, #d0603d 100%); color: #fff; padding: 26px 18px 22px; text-align: center; }
+  header .brand { font-size: 13px; letter-spacing: 2px; opacity: .85; display: block; }
+  header h1 { font-size: 20px; margin-top: 6px; font-weight: 700; }
+  header .sub { font-size: 12.5px; margin-top: 8px; opacity: .9; display: block; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px 14px 0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 16px; margin-bottom: 16px; box-shadow: 0 2px 10px rgba(120, 50, 30, .07); }
+  .card h2 { font-size: 16px; color: #a82d22; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .card h2 .no { background: #a82d22; color: #fff; width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; flex: none; }
+  .btn { appearance: none; border: none; background: #ff2442; color: #fff; font-size: 14px; font-weight: 600; padding: 9px 18px; border-radius: 20px; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform .08s ease; }
+  .btn:active { transform: scale(.95); }
+  .btn.ghost { background: #fff; color: #ff2442; border: 1.5px solid #ff2442; }
+  .btn.ok { background: #34c77b; }
+  .btn.jump { background: #2b2b33; }
+  .img-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .img-card { text-align: center; }
+  .img-card img { width: 100%; border-radius: 10px; display: block; cursor: zoom-in; }
+  .img-meta { margin-top: 8px; display: flex; flex-direction: column; gap: 3px; text-align: left; }
+  .img-meta .p-tag { font-size: 13px; font-weight: 700; }
+  .img-meta .p-desc { font-size: 12px; color: #8a7a6d; }
+  .save-hint { margin-top: 6px; font-size: 12px; color: #a82d22; background: #faeee9; border-radius: 8px; padding: 5px 10px; display: inline-block; }
+  .title-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px dashed #efe5d8; }
+  .title-item:last-child { border-bottom: none; }
+  .title-item .t-text { flex: 1; font-size: 15px; font-weight: 600; }
+  .title-item .badge { font-size: 11px; color: #a82d22; background: #ffe0d6; border-radius: 10px; padding: 2px 8px; flex: none; }
+  .copy-box { background: #faf6f0; border-radius: 10px; padding: 14px; font-size: 14.5px; white-space: pre-line; color: #4a3a30; margin-bottom: 10px; }
+  .action-row { margin-top: 8px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags .tag { appearance: none; border: none; cursor: pointer; font-family: inherit; background: #fdecec; color: #ff2442; border-radius: 14px; padding: 5px 12px; font-size: 13px; font-weight: 600; line-height: 1.35; transition: transform .08s ease; -webkit-tap-highlight-color: transparent; }
+  .tags .tag.kw { background: #fff3dd; color: #a8651d; }
+  .tags .tag:active { transform: scale(.95); }
+  .tags .tag::after { content: " ⧉"; font-size: 11px; opacity: .65; }
+  .tag-guide { margin-top: 10px; background: #fffaf2; border: 1px solid #f3e4cf; border-radius: 10px; padding: 10px 12px; font-size: 12.5px; color: #7a6555; line-height: 1.65; }
+  .tag-guide b { color: #a82d22; }
+  .tag-guide code { background: #fff; border: 1px solid #eadbc8; border-radius: 4px; padding: 0 4px; color: #ff2442; font-family: inherit; }
+  .tips li { font-size: 13.5px; color: #6b5a4d; margin: 0 0 8px 18px; }
+  .note { font-size: 12px; color: #a09286; margin-top: 10px; }
+  .top-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+  .top-bar .btn { box-shadow: 0 4px 14px rgba(255, 36, 66, .35); padding: 11px 22px; font-size: 15px; }
+  #toast { position: fixed; left: 50%; bottom: 60px; transform: translateX(-50%) translateY(20px); background: rgba(0,0,0,.75); color: #fff; font-size: 14px; padding: 9px 20px; border-radius: 20px; opacity: 0; pointer-events: none; transition: all .25s ease; z-index: 99; }
+  #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+</style>
+</head>
+<body>
+<header>
+  <span class="brand">霞姐鸡煲（衡水桃城） · 素人贴素材 p20/24</span>
+  <h1>衡水打工人加班餐！一人一锅热煲</h1>
+  <span class="sub">加班晚饭一人食｜一人食简餐风·加班热煲</span>
+</header>
+<main>
+  <div class="top-bar">
+    <button class="btn" data-act="copy-full">📝 一键复制文案（标题＋正文＋话题）</button>
+    <button class="btn jump" data-act="publish">🚀 打开小红书图文发布页</button>
+  </div>
+  <div style="text-align:center;margin:-4px 0 12px;font-size:12px;color:#a09286;">三步发布：①复制文案（标题＋正文＋话题） → ②长按保存全部图片 → ③打开发布页粘贴上传；话题已随文案一起复制，若没变蓝再用下方关键词点选，按钮打不开就复制链接到浏览器打开</div>
+
+  <section class="card"><h2><span class="no">1</span><span>配图（按 P1→P3 顺序上传，共 3 张，3:4 竖版）</span></h2><div class="img-grid">
+    <div class="img-card"><img src="p20_1.jpg" alt="P1 砂锅在炉上+木桌（竖图）" onclick="window.open(this.src)"><div class="img-meta"><span class="p-tag">1｜P1 砂锅在炉上+木桌（竖图）</span><span class="p-desc">3:4 竖版 1080×1440，门店实拍调色，无贴纸无文字</span></div><span class="save-hint">📱 手机长按保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span></div><div class="img-card"><img src="p20_2.jpg" alt="P2 砂锅+木桌中景" onclick="window.open(this.src)"><div class="img-meta"><span class="p-tag">2｜P2 砂锅+木桌中景</span><span class="p-desc">3:4 竖版 1080×1440，门店实拍调色，无贴纸无文字</span></div><span class="save-hint">📱 手机长按保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span></div><div class="img-card"><img src="p20_3.jpg" alt="P3 砂锅在炉上+碗筷" onclick="window.open(this.src)"><div class="img-meta"><span class="p-tag">3｜P3 砂锅在炉上+碗筷</span><span class="p-desc">3:4 竖版 1080×1440，门店实拍调色，无贴纸无文字</span></div><span class="save-hint">📱 手机长按保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span></div>
+  </div></section>
+
+  <section class="card"><h2><span class="no">2</span><span>标题（十选一，均在 20 字内）</span></h2>
+    <div class="title-item"><span class="t-text">① 衡水打工人加班餐！一人一锅热煲</span><span class="badge">主推</span><button class="btn ghost" data-act="copy-title">复制</button></div>
+    <div class="title-item"><span class="t-text">② 一个人吃热煲！就在桃城区～</span><button class="btn ghost" data-act="copy-alt" data-val="一个人吃热煲！就在桃城区～">复制</button></div><div class="title-item"><span class="t-text">③ 桃城区一人食！砂锅端上还咕嘟</span><button class="btn ghost" data-act="copy-alt" data-val="桃城区一人食！砂锅端上还咕嘟">复制</button></div><div class="title-item"><span class="t-text">④ 衡水加班晚饭！一个人也要吃热乎</span><button class="btn ghost" data-act="copy-alt" data-val="衡水加班晚饭！一个人也要吃热乎">复制</button></div><div class="title-item"><span class="t-text">⑤ 桃城区单人小锅！米饭配鸡块</span><button class="btn ghost" data-act="copy-alt" data-val="桃城区单人小锅！米饭配鸡块">复制</button></div><div class="title-item"><span class="t-text">⑥ 衡水一个人吃饭！这锅热煲刚好</span><button class="btn ghost" data-act="copy-alt" data-val="衡水一个人吃饭！这锅热煲刚好">复制</button></div><div class="title-item"><span class="t-text">⑦ 桃城区下班后！一人一煲慢慢吃</span><button class="btn ghost" data-act="copy-alt" data-val="桃城区下班后！一人一煲慢慢吃">复制</button></div><div class="title-item"><span class="t-text">⑧ 衡水一人食！下班来一锅砂锅</span><button class="btn ghost" data-act="copy-alt" data-val="衡水一人食！下班来一锅砂锅">复制</button></div><div class="title-item"><span class="t-text">⑨ 桃城区加班夜！砂锅热煲配米饭</span><button class="btn ghost" data-act="copy-alt" data-val="桃城区加班夜！砂锅热煲配米饭">复制</button></div><div class="title-item"><span class="t-text">⑩ 衡水打工人！下班一个人吃煲</span><button class="btn ghost" data-act="copy-alt" data-val="衡水打工人！下班一个人吃煲">复制</button></div>
+  <div class="note">多号同发请各自换标题并错峰 30 分钟以上；标题选定后与正文配套复制。</div></section>
+
+  <section class="card"><h2><span class="no">3</span><span>正文（一人食简餐风·加班热煲，150 字内）</span></h2>
+    <div class="copy-box" id="bodyBox">一个人吃饭也别凑合。八点多才下班，找了家店，点了份量小的砂锅。铁架上火苗舔着锅底，咕嘟声一响，屋里都暖了。鸡肉铺了满锅，还堆得冒尖，先吃一半，剩下的浇汁泡饭，撑得直揉肚子。隔壁桌也是一个人。吃完靠椅背歇了两分钟才结账。
+📍霞姐鸡煲，桃城区自强街。
+加班晚了你会吃点热的还是随便对付？</div>
+    <div class="action-row">
+      <button class="btn" data-act="copy-body">复制正文</button>
+      <button class="btn ghost" data-act="copy-full">复制文案（标题＋正文＋话题｜主推标题）</button>
+    </div></section>
+
+  <section class="card"><h2><span class="no">4</span><span>话题标签（共 10 个）</span></h2><div class="tags">
+    <button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#霞姐鸡煲</button><button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#一人食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#加班晚饭</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#打工人</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#热煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#单人煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#砂锅米饭</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#桃城区美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水探店</button>
+  </div><div class="action-row"><button class="btn" data-act="copy-tag-words">📋 复制全部话题关键词（逐行）</button></div>
+    <div class="tag-guide">
+      <b>话题怎么打上：</b>一键复制的文案末尾已带全部 <code>#话题</code>；如果粘贴后显示为纯文字（平台未识别），请在小红书输入框点「# 话题」按钮（或输入 <code>#</code>），再点下面任意一个话题词复制关键词、粘贴到话题搜索框，点选同名词条，<b>显示成蓝色话题才算打上</b>。
+    </div>
+    <div class="note">品牌词 #霞姐鸡煲 每篇必带；本篇主推「加班晚饭一人食」角度。</div></section>
+
+  <section class="card"><h2><span class="no">5</span><span>发布提醒</span></h2><ul class="tips">
+    <li>发布时间：12:00–13:00 或 18:00–20:00 错峰发布，按场景共鸣选时段</li>
+    <li>配图顺序固定：P1 → P2 → P3，P1 为封面</li>
+    <li>发布前按自己语气微调一两句，更真实；网页发布需扫码登录自己的小红书账号</li>
+    <li>同一账号每周不超过 3 篇；同主题两篇间隔至少 3 天</li>
+    <li>发布后 1 小时内回复评论区，改善零评论问题</li>
+    <li>不添加极限词、功效承诺；价格、套餐以门店实际为准，未核实信息不要自行写上</li>
+  </ul><div class="note">门店地址：衡水市桃城区自强街西侧1幢11号1层</div></section>
+</main>
+<div id="toast">✓ 已复制，去小红书粘贴吧</div>
+
+<script>
+const DATA = {"title": "衡水打工人加班餐！一人一锅热煲", "body": "一个人吃饭也别凑合。八点多才下班，找了家店，点了份量小的砂锅。铁架上火苗舔着锅底，咕嘟声一响，屋里都暖了。鸡肉铺了满锅，还堆得冒尖，先吃一半，剩下的浇汁泡饭，撑得直揉肚子。隔壁桌也是一个人。吃完靠椅背歇了两分钟才结账。\n📍霞姐鸡煲，桃城区自强街。\n加班晚了你会吃点热的还是随便对付？", "tags": ["霞姐鸡煲", "衡水美食", "一人食", "加班晚饭", "打工人", "热煲", "单人煲", "砂锅米饭", "桃城区美食", "衡水探店"], "xhsUrl": "https://creator.xiaohongshu.com/publish/imgNote"};
+function tagStr() { return DATA.tags.map(t => '#' + t).join(' '); }
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 1600);
+}
+function copyText(text, btn, okMsg) {
+  const done = () => {
+    toast(okMsg || '✓ 已复制，去小红书粘贴吧');
+    if (btn) { const old = btn.textContent; btn.textContent = '已复制 ✓'; btn.classList.add('ok');
+      setTimeout(() => { btn.textContent = old; btn.classList.remove('ok'); }, 1600); }
+  };
+  const fallback = () => {
+    const ta = document.createElement('textarea'); ta.value = text;
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.focus(); ta.select();
+    try { if (document.execCommand('copy')) done(); else toast('复制失败，请长按文字手动复制'); }
+    catch (e) { toast('复制失败，请长按文字手动复制'); }
+    document.body.removeChild(ta);
+  };
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done).catch(fallback);
+  } else fallback();
+}
+document.querySelector('main').addEventListener('click', function(e) {
+  const btn = e.target.closest('[data-act]');
+  if (!btn) return;
+  const act = btn.dataset.act;
+  if (act === 'copy-full') copyText(DATA.title + '\n\n' + DATA.body + '\n\n' + tagStr(), btn, '✓ 标题＋正文＋' + DATA.tags.length + '个话题已复制；若话题没变蓝，再用下方关键词逐个点选');
+  else if (act === 'copy-title') copyText(DATA.title, btn);
+  else if (act === 'copy-alt') copyText(btn.dataset.val, btn);
+  else if (act === 'copy-body') copyText(document.getElementById('bodyBox').innerText, btn);
+  else if (act === 'copy-tag') {
+    const word = (btn.textContent || '').replace(/^#/, '').trim();
+    if (word) copyText(word, btn, '已复制关键词「' + word + '」；去小红书点 # 话题后粘贴点选');
+  }
+  else if (act === 'copy-tag-words') copyText(DATA.tags.join('\n'), btn, '已复制 ' + DATA.tags.length + ' 个话题关键词（逐行），去话题搜索框逐个点选');
+  else if (act === 'publish') {
+    let w = null;
+    try { w = window.open(DATA.xhsUrl, '_blank'); } catch (e) { w = null; }
+    if (!w) location.href = DATA.xhsUrl;
+    toast('正在打开小红书发布页…打不开就复制链接到浏览器打开');
+  }
+});
+</script>
+</body>
+</html>
