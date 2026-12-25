@@ -80,7 +80,7 @@
     </div></section>
 
   <section class="card"><h2><span class="no">4</span><span>话题标签（共 10 个）</span></h2><div class="tags">
-    <button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#霞姐鸡煲</button><button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#一人食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#加班晚饭</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#打工人</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#热煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#单人煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#砂锅米饭</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#桃城区美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水探店</button>
+    <button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#霞姐鸡煲</button><button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水鸡公煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#桃城区美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水同城</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#砂锅鸡煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#工作餐</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#晚饭</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#拌饭</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#美食攻略</button>
   </div><div class="action-row"><button class="btn" data-act="copy-tag-words">📋 复制全部话题关键词（逐行）</button></div>
     <div class="tag-guide">
       <b>话题怎么打上：</b>一键复制的文案末尾已带全部 <code>#话题</code>；如果粘贴后显示为纯文字（平台未识别），请在小红书输入框点「# 话题」按钮（或输入 <code>#</code>），再点下面任意一个话题词复制关键词、粘贴到话题搜索框，点选同名词条，<b>显示成蓝色话题才算打上</b>。
@@ -99,7 +99,7 @@
 <div id="toast">✓ 已复制，去小红书粘贴吧</div>
 
 <script>
-const DATA = {"title": "衡水打工人加班餐！一人一锅热煲", "body": "一个人吃饭也别凑合。八点多才下班，找了家店，点了份量小的砂锅。铁架上火苗舔着锅底，咕嘟声一响，屋里都暖了。鸡肉铺了满锅，还堆得冒尖，先吃一半，剩下的浇汁泡饭，撑得直揉肚子。隔壁桌也是一个人。吃完靠椅背歇了两分钟才结账。\n一个人，也能好好吃顿晚饭。", "tags": ["霞姐鸡煲", "衡水美食", "一人食", "加班晚饭", "打工人", "热煲", "单人煲", "砂锅米饭", "桃城区美食", "衡水探店"], "xhsUrl": "https://creator.xiaohongshu.com/publish/imgNote"};
+const DATA = {"title": "衡水打工人加班餐！一人一锅热煲", "body": "一个人吃饭也别凑合。八点多才下班，找了家店，点了份量小的砂锅。铁架上火苗舔着锅底，咕嘟声一响，屋里都暖了。鸡肉铺了满锅，还堆得冒尖，先吃一半，剩下的浇汁泡饭，撑得直揉肚子。隔壁桌也是一个人。吃完靠椅背歇了两分钟才结账。\n一个人，也能好好吃顿晚饭。", "tags": ["霞姐鸡煲", "衡水鸡公煲", "衡水美食", "桃城区美食", "衡水同城", "砂锅鸡煲", "工作餐", "晚饭", "拌饭", "美食攻略"], "xhsUrl": "https://creator.xiaohongshu.com/publish/imgNote"};
 function tagStr() { return DATA.tags.map(t => '#' + t).join(' '); }
 function toast(msg) {
   const t = document.getElementById('toast');

@@ -80,7 +80,7 @@
     </div></section>
 
   <section class="card"><h2><span class="no">4</span><span>话题标签（共 10 个）</span></h2><div class="tags">
-    <button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#霞姐鸡煲</button><button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#药膳鸡煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#现点现砍</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#甜醋蘸料</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#生鸡块</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#广东口味</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#桃城区美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#鸡汤锅底</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水鸡煲</button>
+    <button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#霞姐鸡煲</button><button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水鸡公煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#桃城区美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水打卡</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#汤煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#朋友聚餐</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#烟火气</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#喝汤</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#美食探店</button>
   </div><div class="action-row"><button class="btn" data-act="copy-tag-words">📋 复制全部话题关键词（逐行）</button></div>
     <div class="tag-guide">
       <b>话题怎么打上：</b>一键复制的文案末尾已带全部 <code>#话题</code>；如果粘贴后显示为纯文字（平台未识别），请在小红书输入框点「# 话题」按钮（或输入 <code>#</code>），再点下面任意一个话题词复制关键词、粘贴到话题搜索框，点选同名词条，<b>显示成蓝色话题才算打上</b>。
@@ -99,7 +99,7 @@
 <div id="toast">✓ 已复制，去小红书粘贴吧</div>
 
 <script>
-const DATA = {"title": "衡水药膳鸡煲！现点现砍的嫩鸡", "body": "广东朋友带路的吃法，说像她家里的味道。鸡是现点现砍端上桌的，生鸡块直接拨进烧开的药膳汤底，再煮上几分钟。夹一块出来，肉是嫩的那种，不柴，蘸上甜醋辣椒小料，那味儿一下就来了。\n这吃法我记住了，回去也想试试复刻。", "tags": ["霞姐鸡煲", "衡水美食", "药膳鸡煲", "现点现砍", "甜醋蘸料", "生鸡块", "广东口味", "桃城区美食", "鸡汤锅底", "衡水鸡煲"], "xhsUrl": "https://creator.xiaohongshu.com/publish/imgNote"};
+const DATA = {"title": "衡水药膳鸡煲！现点现砍的嫩鸡", "body": "广东朋友带路的吃法，说像她家里的味道。鸡是现点现砍端上桌的，生鸡块直接拨进烧开的药膳汤底，再煮上几分钟。夹一块出来，肉是嫩的那种，不柴，蘸上甜醋辣椒小料，那味儿一下就来了。\n这吃法我记住了，回去也想试试复刻。", "tags": ["霞姐鸡煲", "衡水鸡公煲", "衡水美食", "桃城区美食", "衡水打卡", "汤煲", "朋友聚餐", "烟火气", "喝汤", "美食探店"], "xhsUrl": "https://creator.xiaohongshu.com/publish/imgNote"};
 function tagStr() { return DATA.tags.map(t => '#' + t).join(' '); }
 function toast(msg) {
   const t = document.getElementById('toast');

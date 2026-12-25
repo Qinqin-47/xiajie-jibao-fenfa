@@ -80,7 +80,7 @@
     </div></section>
 
   <section class="card"><h2><span class="no">4</span><span>话题标签（共 10 个）</span></h2><div class="tags">
-    <button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#霞姐鸡煲</button><button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#干香鸡煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#收汁</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#酱香</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#洋葱片</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#下饭</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#重庆鸡公煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#桃城区美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水探店</button>
+    <button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#霞姐鸡煲</button><button type="button" class="tag" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水鸡公煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#衡水美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#桃城区美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#河北美食</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#酱香鸡公煲</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#周末聚餐</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#今天吃什么</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#洋葱</button><button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#本地人推荐</button>
   </div><div class="action-row"><button class="btn" data-act="copy-tag-words">📋 复制全部话题关键词（逐行）</button></div>
     <div class="tag-guide">
       <b>话题怎么打上：</b>一键复制的文案末尾已带全部 <code>#话题</code>；如果粘贴后显示为纯文字（平台未识别），请在小红书输入框点「# 话题」按钮（或输入 <code>#</code>），再点下面任意一个话题词复制关键词、粘贴到话题搜索框，点选同名词条，<b>显示成蓝色话题才算打上</b>。
@@ -99,7 +99,7 @@
 <div id="toast">✓ 已复制，去小红书粘贴吧</div>
 
 <script>
-const DATA = {"title": "衡水干香鸡煲！收汁收到位", "body": "这锅吃到后面会发现汁水越来越干，鸡块裹上一层浓浓的酱色，边边有点焦焦的，香味比刚上桌更冲。洋葱片在锅底被煎得发甜，配着略带嚼劲的鸡肉，越嚼越香。喜欢干香口的可以多煮一会儿再动筷。\n这口焦香，配饭刚刚好。", "tags": ["霞姐鸡煲", "衡水美食", "干香鸡煲", "收汁", "酱香", "洋葱片", "下饭", "重庆鸡公煲", "桃城区美食", "衡水探店"], "xhsUrl": "https://creator.xiaohongshu.com/publish/imgNote"};
+const DATA = {"title": "衡水干香鸡煲！收汁收到位", "body": "这锅吃到后面会发现汁水越来越干，鸡块裹上一层浓浓的酱色，边边有点焦焦的，香味比刚上桌更冲。洋葱片在锅底被煎得发甜，配着略带嚼劲的鸡肉，越嚼越香。喜欢干香口的可以多煮一会儿再动筷。\n这口焦香，配饭刚刚好。", "tags": ["霞姐鸡煲", "衡水鸡公煲", "衡水美食", "桃城区美食", "河北美食", "酱香鸡公煲", "周末聚餐", "今天吃什么", "洋葱", "本地人推荐"], "xhsUrl": "https://creator.xiaohongshu.com/publish/imgNote"};
 function tagStr() { return DATA.tags.map(t => '#' + t).join(' '); }
 function toast(msg) {
   const t = document.getElementById('toast');
